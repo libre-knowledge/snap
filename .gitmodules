@@ -52,3 +52,8 @@
 	url = https://github.com/canonical/craft-application.git
 	ignore = dirty
 	shallow = true
+[submodule "Sommelier Core Scripts"]
+	path = Sommelier Core Scripts
+	url = https://github.com/snapcrafters/sommelier-core.git
+	ignore = dirty
+	shallow = true

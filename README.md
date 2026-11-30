@@ -26,6 +26,8 @@
   打包 Snap 軟體包用的官方工具
 * [Snapcrafters Template Plus](https://gitlab.com/brlin/snapcrafters-template-plus)  
   一個基於 Snapcrafters Template 的專案範本，提供更完整的 Snap 應用開發輔助。
+* [Sommelier Core Scripts](https://github.com/snapcrafters/sommelier-core)  
+  輔助打包 Wine 應用軟體的 Snap 軟體包
 
 ## 其他
 
